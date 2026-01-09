@@ -1,6 +1,5 @@
 # custom-dropdown-menu
-custom dropdown menu that lets users select an item from a list. The dropdown should have a default state showing a placeholder text, an open state revealing all options, and a selected state where the chosen item is displayed. When an item is selected, the dropdown closes, and the selected item is highlighted.
-Absolutely, Summer — here’s a clean, professional, beginner‑friendly README.md tailored to the exact project requirements. It’s structured the way dev communities expect, and it leaves room for you to expand if you decide to add accessibility, animations, or branding later.
+https://roadmap.sh/projects/custom-dropdown
 
 🌼 Custom Dropdown Component
 A simple, interactive custom dropdown built with HTML, CSS, and JavaScript. This project demonstrates DOM manipulation, event handling, and creating responsive UI components without relying on native <select> elements.
